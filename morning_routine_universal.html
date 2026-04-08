@@ -1,0 +1,250 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.wrap { padding: 1.5rem 0; max-width: 680px; }
+.hdr { margin-bottom: 1.5rem; }
+.hdr h2 { font-size: 22px; font-weight: 500; color: var(--color-text-primary); }
+.hdr p { font-size: 14px; color: var(--color-text-secondary); margin-top: 4px; }
+.timeline { display: flex; flex-direction: column; }
+.block { display: flex; gap: 16px; align-items: stretch; }
+.step-col { display: flex; flex-direction: column; align-items: center; width: 48px; flex-shrink: 0; }
+.step-num { width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 500; background: var(--color-background-secondary); color: var(--color-text-secondary); flex-shrink: 0; }
+.ls { flex: 1; width: 2px; background: var(--color-border-tertiary); margin: 4px 0; min-height: 12px; }
+.cc { flex: 1; padding-bottom: 20px; }
+.card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 14px 16px; }
+.ch { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.ci { width: 28px; height: 28px; border-radius: var(--border-radius-md); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.ct { font-size: 15px; font-weight: 500; color: var(--color-text-primary); flex: 1; }
+.cd-dur { font-size: 11px; color: var(--color-text-secondary); background: var(--color-background-secondary); padding: 2px 8px; border-radius: 20px; white-space: nowrap; }
+.cd { font-size: 13px; color: var(--color-text-secondary); line-height: 1.6; }
+.cd ul { list-style: none; display: flex; flex-direction: column; gap: 3px; }
+.cd ul li::before { content: "– "; }
+.science { font-size: 11px; color: var(--color-text-tertiary); margin-top: 8px; font-style: italic; line-height: 1.5; }
+.badge { display: inline-block; font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: 20px; margin-top: 8px; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.tag { font-size: 10px; font-weight: 500; padding: 2px 7px; border-radius: 20px; background: var(--color-background-secondary); color: var(--color-text-secondary); border: 0.5px solid var(--color-border-tertiary); }
+.mantra { background: var(--color-background-secondary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 14px 16px; margin-top: 8px; }
+.mantra .ml { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
+.mantra p { font-size: 13px; color: var(--color-text-secondary); line-height: 1.6; }
+.who-row { display: flex; gap: 8px; margin-bottom: 1.5rem; flex-wrap: wrap; }
+.who-pill { font-size: 12px; font-weight: 500; padding: 4px 12px; border-radius: 20px; border: 0.5px solid var(--color-border-tertiary); color: var(--color-text-secondary); background: var(--color-background-secondary); }
+</style>
+
+<div class="wrap">
+  <div class="hdr">
+    <h2>Morning Routine</h2>
+    <p>Start from when you wake up · Do each block in order</p>
+  </div>
+
+  <div class="who-row">
+    <span class="who-pill">Entrepreneur</span>
+    <span class="who-pill">Student</span>
+    <span class="who-pill">Professional</span>
+    <span class="who-pill">Anyone</span>
+  </div>
+
+  <div class="timeline">
+
+    <div class="block">
+      <div class="step-col">
+        <div class="step-num">01</div>
+        <div class="ls"></div>
+      </div>
+      <div class="cc">
+        <div class="card">
+          <div class="ch">
+            <div class="ci" style="background:#E1F5EE;">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5" stroke="#0F6E56" stroke-width="1.5"/><path d="M8 5v3l2 2" stroke="#0F6E56" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <span class="ct">No phone — first 10 minutes</span>
+            <span class="cd-dur">10 min</span>
+          </div>
+          <div class="cd">
+            <ul>
+              <li>Do not touch your phone the moment you wake up</li>
+              <li>Your brain is in its most suggestible state — protect it</li>
+              <li>Drink a full glass of water immediately</li>
+            </ul>
+          </div>
+          <div class="science">Science: Cortisol peaks within 30–45 min of waking. Checking your phone spikes stress hormones before your brain is fully awake.</div>
+          <span class="badge" style="background:#E1F5EE; color:#0F6E56;">Own your first thought</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="step-col">
+        <div class="step-num">02</div>
+        <div class="ls"></div>
+      </div>
+      <div class="cc">
+        <div class="card">
+          <div class="ch">
+            <div class="ci" style="background:#E6F1FB;">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 8c0-2.21 1.79-4 4-4s4 1.79 4 4-1.79 4-4 4" stroke="#185FA5" stroke-width="1.5" stroke-linecap="round"/><path d="M2 11l2-2-2-2" stroke="#185FA5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="ct">Move your body</span>
+            <span class="cd-dur">10–20 min</span>
+          </div>
+          <div class="cd">
+            <ul>
+              <li>Walk, stretch, workout, yoga — anything that gets you moving</li>
+              <li>Even 10 minutes is enough to activate your brain</li>
+              <li>Outside light exposure is a bonus — go outside if you can</li>
+            </ul>
+          </div>
+          <div class="science">Science: Morning movement increases dopamine, serotonin, and BDNF — the brain's growth hormone. It sharpens focus for hours after.</div>
+          <span class="badge" style="background:#E6F1FB; color:#185FA5;">Body first, brain follows</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="step-col">
+        <div class="step-num">03</div>
+        <div class="ls"></div>
+      </div>
+      <div class="cc">
+        <div class="card">
+          <div class="ch">
+            <div class="ci" style="background:#FAEEDA;">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 2v4l3 2" stroke="#854F0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="8" r="6" stroke="#854F0B" stroke-width="1.5"/></svg>
+            </div>
+            <span class="ct">Silence & breathe</span>
+            <span class="cd-dur">5 min</span>
+          </div>
+          <div class="cd">
+            <ul>
+              <li>Sit quietly — no music, no podcast, no input</li>
+              <li>Breathe slowly: in for 4, hold for 4, out for 6</li>
+              <li>Just observe your thoughts without reacting to them</li>
+            </ul>
+          </div>
+          <div class="science">Science: Controlled breathing activates the parasympathetic nervous system, lowering anxiety and improving decision-making clarity.</div>
+          <span class="badge" style="background:#FAEEDA; color:#854F0B;">Calm is a competitive advantage</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="step-col">
+        <div class="step-num">04</div>
+        <div class="ls"></div>
+      </div>
+      <div class="cc">
+        <div class="card">
+          <div class="ch">
+            <div class="ci" style="background:#EEEDFE;">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 8h8M4 5h8M4 11h5" stroke="#534AB7" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <span class="ct">Write — 3 things</span>
+            <span class="cd-dur">5–10 min</span>
+          </div>
+          <div class="cd">
+            <ul>
+              <li>What is the one thing I must do today?</li>
+              <li>What am I grateful for right now?</li>
+              <li>What intention or mindset do I need today?</li>
+            </ul>
+          </div>
+          <div class="science">Science: Gratitude journaling rewires the brain's reward circuit. Writing goals by hand increases memory encoding and follow-through by up to 42%.</div>
+          <span class="badge" style="background:#EEEDFE; color:#534AB7;">Clarity before caffeine</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="step-col">
+        <div class="step-num">05</div>
+        <div class="ls"></div>
+      </div>
+      <div class="cc">
+        <div class="card">
+          <div class="ch">
+            <div class="ci" style="background:#EAF3DE;">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 3c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5" stroke="#3B6D11" stroke-width="1.5" stroke-linecap="round"/><path d="M11 3l2 2-2 2" stroke="#3B6D11" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="ct">Fuel your body</span>
+            <span class="cd-dur">10–15 min</span>
+          </div>
+          <div class="cd">
+            <ul>
+              <li>Eat a real breakfast — protein, healthy fats, complex carbs</li>
+              <li>Delay caffeine by at least 90 minutes after waking</li>
+              <li>No sugar spikes — they crash your focus within an hour</li>
+            </ul>
+          </div>
+          <div class="science">Science: Adenosine (your sleep pressure hormone) clears in the first 90 min. Caffeine before then builds dependency without added alertness benefit.</div>
+          <span class="badge" style="background:#EAF3DE; color:#3B6D11;">Feed the machine right</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="step-col">
+        <div class="step-num">06</div>
+        <div class="ls"></div>
+      </div>
+      <div class="cc">
+        <div class="card">
+          <div class="ch">
+            <div class="ci" style="background:#FAEEDA;">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="#854F0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="ct">Deep work — first block</span>
+            <span class="cd-dur">25–90 min</span>
+          </div>
+          <div class="cd">
+            <ul>
+              <li>Entrepreneur: build, create, strategize — your #1 priority</li>
+              <li>Student: study, review, write — hardest subject first</li>
+              <li>Professional: tackle your most important task before anything else</li>
+              <li>No email, no social — single focus only</li>
+            </ul>
+          </div>
+          <div class="science">Science: Prefrontal cortex performance peaks in the first 2–4 hours after waking. This is your biological window for your hardest, most valuable work.</div>
+          <div class="tags">
+            <span class="tag">Entrepreneur</span>
+            <span class="tag">Student</span>
+            <span class="tag">Professional</span>
+          </div>
+          <span class="badge" style="background:#FAEEDA; color:#854F0B;">Golden hours of the brain</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="step-col">
+        <div class="step-num">07</div>
+        <div class="ls" style="opacity:0;"></div>
+      </div>
+      <div class="cc">
+        <div class="card">
+          <div class="ch">
+            <div class="ci" style="background:#F1EFE8;">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 3v5l3 3" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="8" r="6" stroke="#5F5E5A" stroke-width="1.5"/></svg>
+            </div>
+            <span class="ct">Now open the world</span>
+            <span class="cd-dur">After deep work</span>
+          </div>
+          <div class="cd">
+            <ul>
+              <li>Check messages, email, and social — now it is safe</li>
+              <li>You have already won the first part of your day</li>
+              <li>Respond, react, and engage from a position of strength</li>
+            </ul>
+          </div>
+          <div class="science">Science: Reactive tasks (email, social) use a different cognitive mode than creative deep work. Doing them after protects your best mental energy.</div>
+          <span class="badge" style="background:#F1EFE8; color:#5F5E5A;">You set the pace today</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="mantra">
+    <div class="ml">The rule</div>
+    <p>Your morning does not care if you are an entrepreneur, a student, or just trying to get through the day. The biology is the same for everyone. Win the first hour and your brain rewards you with focus, energy, and clarity for the rest of it.</p>
+  </div>
+
+</div>
